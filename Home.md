@@ -13,4 +13,4 @@ Even thought the custom chart editor for jubeat plus on iOS is not formally name
 
 # Why use F.E.I.S. ?
 
-It's kind of a _choose your *nix text editor_ situation. Yeah, sure, you can edit fumens the old fashioned way with a text editor and it gives you more flexibility and so on and so on, but for the rest of us in desperate need for something with a lot more GUI F.E.I.S. is here to try and save the day.
+It's kind of a _choose your *nix text editor_ situation. Yeah, sure, you can edit fumens the old-fashioned way with a text editor and it gives you more flexibility and so on and so on, but for the rest of us in desperate need for something with a lot more GUI, F.E.I.S. is here to try and save the day.
