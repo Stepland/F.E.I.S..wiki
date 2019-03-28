@@ -41,12 +41,13 @@ Let's first enter the file metadata by going to `File > Properties`, the Propert
 
 ![Empty Properties](https://i.imgur.com/OwGHtmA.png)
 
-Fill in the info, the music and image fields will light up in either green or red depending on whether F.E.I.S managed to open the associated files
+Fill in the info, the music and image fields will light up in either green or red depending on whether F.E.I.S managed to open the associated files or not
 
 :information_source:
 > F.E.I.S most notably does not support .mp3 , use .ogg .wav or .flac
 >
 > .jpg and .png should be fine
+
 
 ![Filled in Properties](https://i.imgur.com/AJpggb4.png)
 
@@ -70,6 +71,15 @@ Select a Difficulty name and a Level then press the button
 >
 > The level is just some integer value, can even be negative who cares really
 >
-> Leave the resolution to 240 unless you now what you are doing
+> Leave the resolution at 240 unless you now what you are doing
+
+The newly created chart is now selected as you can see in the Playback Status bar at the bottom, the chart Difficulty Name and Level are displayed instead of `No chart selected` :
 
 ![Newly created chart](https://i.imgur.com/ib21aqA.png)
+
+You can now add notes !
+Just by click on the squares ...
+
+![New Note](https://i.imgur.com/sMLKrYa.png)
+
+Here I've opened the Linea View (`View > Linear View`) to get a better sense of what I'm doing
