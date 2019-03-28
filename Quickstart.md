@@ -82,4 +82,4 @@ Just click on the squares ...
 
 ![New Note](https://i.imgur.com/sMLKrYa.png)
 
-Here I've opened the Linea View (`View > Linear View`) to get a better sense of what I'm doing
+Here I've opened the Linear View (`View > Linear View`) to get a better sense of what I'm doing
