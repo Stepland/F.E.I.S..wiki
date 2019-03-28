@@ -37,7 +37,7 @@ Once this is done you should end up with something looking like this :
 
 ![Empty memon file](https://i.imgur.com/3N3kgTk.png)
 
-Let's first enter the file metadata by going to `File > Properties`, the Properties windows pops up :
+Let's first enter the file metadata by going to `File > Properties`, the Properties window pops up :
 
 ![Empty Properties](https://i.imgur.com/OwGHtmA.png)
 
