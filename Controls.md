@@ -23,3 +23,17 @@ If you are familiar with ArrowVortex the keyboard controls are basically the sam
 * `F3` Toggle Beat tick
 * `F4` Toggle Note tick
 * `Shift+F4` Toggle Note+Chord tick
+
+# Mouse
+
+## Playfield
+
+
+### Left click
+Creates a note at the current time & position, if you are currently in the collision zone of another note it will be deleted instead
+
+### Right click
+Create a long note :
+ * Right click & hold on the square you want the long note to land on
+ * While still holding Right click, drag the mouse the where you want to tail to start from
+ * While still holding Right click, use the `↑ / ↓` to select the ending / starting timing of the long note
