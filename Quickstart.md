@@ -78,7 +78,7 @@ The newly created chart is now selected as you can see in the Playback Status ba
 ![Newly created chart](https://i.imgur.com/ib21aqA.png)
 
 You can now add notes !
-Just by click on the squares ...
+Just click on the squares ...
 
 ![New Note](https://i.imgur.com/sMLKrYa.png)
 
