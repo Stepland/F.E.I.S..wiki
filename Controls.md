@@ -37,6 +37,7 @@ Create a long note :
  * Right click & hold on the square you want the long note to land on
  * While still holding Right click, drag the mouse the where you want to tail to start from
  * While still holding Right click, use the `↑ / ↓` to select the ending / starting timing of the long note
+
 Here's a little visual explanation :
 
 ![Click & hold then drag and move](https://i.imgur.com/OV9lkHQ.png)
