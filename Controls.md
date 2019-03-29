@@ -64,8 +64,8 @@ Creates a note at the current time & position, if you are currently in the colli
 ### Right click
 Create a long note :
  * Right click & hold on the square you want the long note to land on
- * While still holding Right click, drag the mouse the where you want to tail to start from
- * While still holding Right click, use the `↑ / ↓` keys to select the ending / starting timing of the long note
+ * While still holding Right click, drag the mouse where you want to tail to start from
+ * While *still* holding Right click, use the `↑ / ↓` keys to select the ending / starting timing of the long note
 
 Here's a little visual explanation :
 
