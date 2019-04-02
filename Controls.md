@@ -2,7 +2,6 @@
 
 If you are familiar with ArrowVortex the keyboard controls are basically the same
 
-## Basics
 `↑ / ↓`
 Move backwards / forwards in time according to Snap
 
