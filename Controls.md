@@ -6,7 +6,10 @@ If you are familiar with ArrowVortex the keyboard controls are basically the sam
 Move backwards / forwards in time according to Snap
 
 `← / →`
-Change Snap (cycles through the divisors or the fumen's resolution, displayed multiplied by 4)
+Change Snap
+
+:information_source:
+> cycles through the divisors or the fumen's resolution, displayed multiplied by 4
 
 `Space`
 Play / Pause
